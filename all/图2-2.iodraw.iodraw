@@ -100,8 +100,8 @@
         <mxCell id="EsKrW5BNiEfTLH8s7-I--36" value="&lt;font style=&quot;font-size: 11px;&quot;&gt;选中连通域&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="381" y="275" width="66" height="15" as="geometry" />
         </mxCell>
-        <mxCell id="EsKrW5BNiEfTLH8s7-I--37" value="&lt;font style=&quot;font-size: 11px;&quot;&gt;选中连通域&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="490" y="320" width="66" height="15" as="geometry" />
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--37" value="&lt;font style=&quot;font-size: 11px;&quot;&gt;距离变换&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="514" y="275" width="60" height="15" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
