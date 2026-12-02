@@ -165,7 +165,7 @@
           <mxGeometry x="14" y="0.25" width="40" height="16.5" as="geometry" />
         </mxCell>
         <mxCell id="EsKrW5BNiEfTLH8s7-I--62" value="分割模型" style="rounded=1;whiteSpace=wrap;html=1;arcSize=11;fillColor=#e9f2fa;container=0;" vertex="1" parent="1">
-          <mxGeometry x="540" y="149.25" width="90" height="31" as="geometry" />
+          <mxGeometry x="540" y="160" width="90" height="31" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
