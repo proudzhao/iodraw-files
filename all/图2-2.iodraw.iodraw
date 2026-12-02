@@ -7,6 +7,14 @@
         <mxCell id="EsKrW5BNiEfTLH8s7-I--1" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="510" y="80" width="170" height="170" as="geometry" />
         </mxCell>
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="EsKrW5BNiEfTLH8s7-I--10" target="EsKrW5BNiEfTLH8s7-I--8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="175" y="250" />
+              <mxPoint x="120" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
         <mxCell id="EsKrW5BNiEfTLH8s7-I--10" value="比较掩码" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#e9f2fa;" vertex="1" parent="1">
           <mxGeometry x="135" y="216" width="80" height="20" as="geometry" />
         </mxCell>
