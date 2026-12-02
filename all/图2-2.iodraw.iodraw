@@ -22,8 +22,11 @@
         <mxCell id="EsKrW5BNiEfTLH8s7-I--6" value="当前预测" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="90" y="100" width="60" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="EsKrW5BNiEfTLH8s7-I--7" value="当前预测" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--7" value="真值预测" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="200" y="100" width="60" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--8" value="当前预测" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="120" width="60" height="20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
