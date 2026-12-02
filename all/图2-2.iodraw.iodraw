@@ -167,6 +167,9 @@
         <mxCell id="EsKrW5BNiEfTLH8s7-I--62" value="分割模型" style="rounded=1;whiteSpace=wrap;html=1;arcSize=11;fillColor=#e9f2fa;container=0;" vertex="1" parent="1">
           <mxGeometry x="540" y="164" width="90" height="31" as="geometry" />
         </mxCell>
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--63" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;(c) 预测更新&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;container=0;" vertex="1" parent="1">
+          <mxGeometry x="535" y="69" width="90" height="20" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
