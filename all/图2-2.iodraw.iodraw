@@ -103,9 +103,6 @@
         <mxCell id="EsKrW5BNiEfTLH8s7-I--37" value="&lt;font style=&quot;font-size: 11px;&quot;&gt;距离变换&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="422" y="292.5" width="60" height="15" as="geometry" />
         </mxCell>
-        <mxCell id="EsKrW5BNiEfTLH8s7-I--39" value="取峰值为新点击" style="rounded=1;whiteSpace=wrap;html=1;arcSize=11;fillColor=#e8f6f3;container=0;" vertex="1" parent="1">
-          <mxGeometry x="406" y="335" width="93" height="25" as="geometry" />
-        </mxCell>
         <mxCell id="EsKrW5BNiEfTLH8s7-I--45" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;(b) 点击生成&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;container=0;" vertex="1" parent="1">
           <mxGeometry x="273" y="69" width="90" height="20" as="geometry" />
         </mxCell>
