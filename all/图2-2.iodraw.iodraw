@@ -158,8 +158,8 @@
         <mxCell id="EsKrW5BNiEfTLH8s7-I--58" value="&lt;b&gt;&lt;font style=&quot;font-size: 11px;&quot; color=&quot;#ffffff&quot;&gt;+&lt;/font&gt;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="EsKrW5BNiEfTLH8s7-I--59">
           <mxGeometry width="10" height="15" as="geometry" />
         </mxCell>
-        <mxCell id="EsKrW5BNiEfTLH8s7-I--60" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="670" y="96.5" width="60" height="30" as="geometry" />
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--60" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;正点击&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="670" y="96.5" width="40" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
