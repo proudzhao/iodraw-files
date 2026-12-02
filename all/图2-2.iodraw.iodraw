@@ -120,7 +120,8 @@
             <Array as="points">
               <mxPoint x="170" y="360" />
               <mxPoint x="250" y="360" />
-              <mxPoint x="250" y="72" />
+              <mxPoint x="250" y="75" />
+              <mxPoint x="280" y="75" />
             </Array>
           </mxGeometry>
         </mxCell>
