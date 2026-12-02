@@ -88,6 +88,12 @@
         <mxCell id="EsKrW5BNiEfTLH8s7-I--25" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0000;aspect=fixed;" vertex="1" parent="1">
           <mxGeometry x="411" y="130" width="15" height="15" as="geometry" />
         </mxCell>
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--26" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="470" y="200" as="sourcePoint" />
+            <mxPoint x="520" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
