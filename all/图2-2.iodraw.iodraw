@@ -82,8 +82,8 @@
         <mxCell id="EsKrW5BNiEfTLH8s7-I--9" value="&lt;font color=&quot;#f19d68&quot; face=&quot;Times New Roman&quot;&gt;误分 FP (-)&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;container=0;" vertex="1" parent="1">
           <mxGeometry x="135" y="255" width="70" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="EsKrW5BNiEfTLH8s7-I--30" value="选择误差区域" style="rounded=1;whiteSpace=wrap;html=1;arcSize=11;fillColor=#e9f2fa;container=0;" vertex="1" parent="1">
-          <mxGeometry x="300" y="90" width="80" height="20" as="geometry" />
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--30" value="选择误差区域" style="rounded=1;whiteSpace=wrap;html=1;arcSize=11;fillColor=#e8f6f3;container=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="90" width="90" height="20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
