@@ -106,7 +106,7 @@
         <mxCell id="EsKrW5BNiEfTLH8s7-I--45" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;(b) 点击生成&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;container=0;" vertex="1" parent="1">
           <mxGeometry x="273" y="69" width="90" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="EsKrW5BNiEfTLH8s7-I--46" value="选择误差区域" style="rounded=1;whiteSpace=wrap;html=1;arcSize=11;fillColor=#e8f6f3;container=0;" vertex="1" parent="1">
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--46" value="取峰值为新点击" style="rounded=1;whiteSpace=wrap;html=1;arcSize=11;fillColor=#e8f6f3;container=0;" vertex="1" parent="1">
           <mxGeometry x="407" y="100" width="90" height="20" as="geometry" />
         </mxCell>
       </root>
