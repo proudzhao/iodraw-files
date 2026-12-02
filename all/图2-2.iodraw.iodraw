@@ -23,7 +23,7 @@
           <mxGeometry x="351" y="160" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="EsKrW5BNiEfTLH8s7-I--25" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0000;aspect=fixed;" vertex="1" parent="1">
-          <mxGeometry x="348" y="179" width="15" height="15" as="geometry" />
+          <mxGeometry x="348" y="190" width="15" height="15" as="geometry" />
         </mxCell>
         <mxCell id="EsKrW5BNiEfTLH8s7-I--26" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#FF0000;" edge="1" parent="1" source="EsKrW5BNiEfTLH8s7-I--24" target="EsKrW5BNiEfTLH8s7-I--22">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
@@ -92,7 +92,7 @@
           <mxGeometry x="280" y="73" width="90" height="30" as="geometry" />
         </mxCell>
         <mxCell id="EsKrW5BNiEfTLH8s7-I--32" value="提取最大连通区域" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="334" y="117.5" width="114" height="21.5" as="geometry" />
+          <mxGeometry x="334" y="129.25" width="114" height="21.5" as="geometry" />
         </mxCell>
         <mxCell id="EsKrW5BNiEfTLH8s7-I--35" value="DT" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="363" y="247.5" width="51" height="18.5" as="geometry" />
