@@ -189,8 +189,8 @@
         <mxCell id="EsKrW5BNiEfTLH8s7-I--63" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;(c) 预测更新&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;container=0;" vertex="1" parent="1">
           <mxGeometry x="573" y="69" width="90" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="EsKrW5BNiEfTLH8s7-I--69" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="372" y="360" width="148" height="20" as="geometry" />
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--69" value="下一轮预测" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="324" y="360" width="148" height="20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
