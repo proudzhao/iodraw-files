@@ -1,6 +1,6 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" version="24.7.17">
   <diagram name="第 1 页" id="EiJ9AwAsQ4Y_tbiuqEaZ">
-    <mxGraphModel dx="546" dy="294" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="883" dy="475" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -145,6 +145,9 @@
         </mxCell>
         <mxCell id="EsKrW5BNiEfTLH8s7-I--53" value="&lt;font style=&quot;font-size: 11px;&quot;&gt;下一轮预测&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="577" y="311.25" width="66" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--56" value="取峰值为新点击" style="rounded=1;whiteSpace=wrap;html=1;arcSize=11;fillColor=#e8f6f3;container=0;" vertex="1" parent="1">
+          <mxGeometry x="417" y="106" width="90" height="31" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
