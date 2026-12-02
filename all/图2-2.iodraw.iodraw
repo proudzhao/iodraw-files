@@ -192,6 +192,9 @@
         <mxCell id="EsKrW5BNiEfTLH8s7-I--69" value="&lt;font color=&quot;#347cb2&quot;&gt;下一轮预测回到误差定位&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="324" y="360" width="148" height="20" as="geometry" />
         </mxCell>
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.001;entryY=0.382;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="EsKrW5BNiEfTLH8s7-I--46" target="EsKrW5BNiEfTLH8s7-I--56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
