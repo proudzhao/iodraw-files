@@ -143,7 +143,7 @@
         <mxCell id="EsKrW5BNiEfTLH8s7-I--46" value="取峰值为新点击" style="rounded=1;whiteSpace=wrap;html=1;arcSize=11;fillColor=#e8f6f3;container=0;" vertex="1" parent="1">
           <mxGeometry x="445" y="96" width="90" height="31" as="geometry" />
         </mxCell>
-        <mxCell id="EsKrW5BNiEfTLH8s7-I--68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#347cb2;" edge="1" parent="1" source="EsKrW5BNiEfTLH8s7-I--52" target="EsKrW5BNiEfTLH8s7-I--2">
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#347cb2;endArrow=blockThin;endFill=1;" edge="1" parent="1" source="EsKrW5BNiEfTLH8s7-I--52" target="EsKrW5BNiEfTLH8s7-I--2">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="700" y="276" />
@@ -188,6 +188,9 @@
         </mxCell>
         <mxCell id="EsKrW5BNiEfTLH8s7-I--63" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;(c) 预测更新&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;container=0;" vertex="1" parent="1">
           <mxGeometry x="573" y="69" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--69" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="372" y="360" width="148" height="20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
