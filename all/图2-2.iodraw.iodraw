@@ -94,8 +94,8 @@
         <mxCell id="EsKrW5BNiEfTLH8s7-I--32" value="提取最大连通区域" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="422" y="100" width="114" height="21.5" as="geometry" />
         </mxCell>
-        <mxCell id="EsKrW5BNiEfTLH8s7-I--35" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="449" y="226" width="60" height="22.5" as="geometry" />
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--35" value="DT" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="451" y="229" width="51" height="18.5" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
