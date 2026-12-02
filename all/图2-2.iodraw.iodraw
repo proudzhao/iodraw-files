@@ -86,7 +86,7 @@
           <mxGeometry x="414" y="100" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="EsKrW5BNiEfTLH8s7-I--25" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0000;" vertex="1" parent="1">
-          <mxGeometry x="620" y="120" width="10" height="10" as="geometry" />
+          <mxGeometry x="570" y="120" width="20" height="20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
