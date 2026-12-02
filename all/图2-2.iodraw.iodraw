@@ -20,7 +20,7 @@
           <mxGeometry x="195" y="250" width="70" height="20" as="geometry" />
         </mxCell>
         <mxCell id="EsKrW5BNiEfTLH8s7-I--10" value="比较掩码" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#e9f2fa;" vertex="1" parent="1">
-          <mxGeometry x="140" y="210" width="80" height="20" as="geometry" />
+          <mxGeometry x="135" y="210" width="80" height="20" as="geometry" />
         </mxCell>
         <mxCell id="EsKrW5BNiEfTLH8s7-I--11" value="" style="group" vertex="1" connectable="0" parent="1">
           <mxGeometry x="80" y="100" width="190" height="80" as="geometry" />
@@ -36,6 +36,9 @@
         </mxCell>
         <mxCell id="EsKrW5BNiEfTLH8s7-I--7" value="真值预测" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="EsKrW5BNiEfTLH8s7-I--11">
           <mxGeometry x="120" width="60" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="EsKrW5BNiEfTLH8s7-I--2" target="EsKrW5BNiEfTLH8s7-I--10">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
