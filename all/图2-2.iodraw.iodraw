@@ -28,7 +28,7 @@
         <mxCell id="EsKrW5BNiEfTLH8s7-I--8" value="&lt;font face=&quot;Times New Roman&quot;&gt;漏分 FN (+)&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="85" y="250" width="70" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="EsKrW5BNiEfTLH8s7-I--9" value="&lt;font face=&quot;Times New Roman&quot;&gt;漏分 FN (+)&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="EsKrW5BNiEfTLH8s7-I--9" value="&lt;font face=&quot;Times New Roman&quot;&gt;误分 FP (-)&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="195" y="250" width="70" height="20" as="geometry" />
         </mxCell>
       </root>
